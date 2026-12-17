@@ -55,3 +55,18 @@ Sample output:
 ## Disclaimer
 
 Educational and informational use only. Not investment advice.
+
+## Citation
+
+```bibtex
+@software{fundamental-analysis,
+  title = {Fundamental Analysis},
+  author = {zaserbinomk},
+  year = {2026},
+  url = {https://github.com/zaserbinomk/fundamental-analysis}
+}
+```
+
+Architecture: `core.py` (pure stdlib) → `__main__.py` (CLI) → `data/` (bundled CSV) → `docs/` (GitHub Pages landing).
+
+Code: https://github.com/zaserbinomk/fundamental-analysis

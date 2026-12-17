@@ -1,3 +1,11 @@
+<p align="center">
+  <a href="https://zaserbinomk.github.io/fundamental-analysis/">
+    <img src="docs/assets/banner.svg" alt="Fundamental Analysis" width="840">
+  </a>
+</p>
+
+<a href="https://zaserbinomk.github.io/fundamental-analysis/">⬆️ Open the Fundamental Analysis website</a>
+
 # Fundamental Analysis — Automated Stock Ratio Analysis and Scoring
 
 > **Fundamental analysis** on autopilot: margin, return and growth ratios from a single CSV, rolled into a transparent 0–100 score and a ticker ranking.

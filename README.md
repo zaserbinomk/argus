@@ -70,3 +70,7 @@ Educational and informational use only. Not investment advice.
 Architecture: `core.py` (pure stdlib) → `__main__.py` (CLI) → `data/` (bundled CSV) → `docs/` (GitHub Pages landing).
 
 Code: https://github.com/zaserbinomk/fundamental-analysis
+
+## Markets & indices
+
+Analyze any company with financial statements — S&P 500, Nasdaq and Dow Jones members, or ADRs such as constituents of the Hang Seng Index and Nikkei 225.

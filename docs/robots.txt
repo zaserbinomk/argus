@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://zaserbinomk.github.io/fundamental-analysis/sitemap.xml
+Sitemap: https://zaserbinomk.github.io/argus/sitemap.xml

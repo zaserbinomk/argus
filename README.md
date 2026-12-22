@@ -1,78 +1,69 @@
 <p align="center">
-  <a href="https://zaserbinomk.github.io/fundamental-analysis/">
-    <img src="docs/assets/banner.svg" alt="Fundamental Analysis" width="840">
-  </a>
+  <a href="https://zaserbinomk.github.io/argus/"><img src="docs/assets/banner.svg" alt="Argus" width="100%"></a>
 </p>
 
-<a href="https://zaserbinomk.github.io/fundamental-analysis/">⬆️ Open the Fundamental Analysis website</a>
-<p align="center">
-<img src="https://img.shields.io/badge/python-3.10%2B-3776ab?logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/license-MIT-3da639" alt="License">
-<img src="https://img.shields.io/badge/deps-stdlib%20only-0f766e" alt="Deps">
-</p>
+<p align="center"><a href="https://zaserbinomk.github.io/argus/"><b>🧭 Guided tutorial — Docs</b></a></p>
 
-<h1 align="center">Fundamental Analysis</h1>
+<div align="center">
 
-<p align="center"><em>Fundamental analysis — ratios, scoring and peer comparison from one CSV.</em></p>
+# Argus
+
+**A modern Windows task manager, built with Rust and GPUI Kit**
+
+🔥 **argus — the modern Rust task manager · 1s refresh, ~18 MB overhead**
+
+[![Version](https://img.shields.io/badge/version-v3.3.0-2f81f7?style=flat-square)](https://github.com/zaserbinomk/argus/releases)
+[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-argus-7c3aed?style=flat-square)](https://github.com/zaserbinomk/argus)
+[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
+
+</div>
 
 ---
 
-## What it does
+## Overview
 
-- Gross / operating / FCF margin, ROE and revenue growth
-- Composite score with fixed weights — no hidden model
-- `analyze` one ticker or `rank` the whole universe
+A modern Windows task manager, built with Rust and GPUI Kit
 
-## Quick start
+- Modern Windows task manager
+- Rust + GPUI Kit native UI
+- Low overhead, instant startup
+- Detailed process & resource view
+
+## Get started
 
 ```bash
-git clone https://github.com/zaserbinomk/fundamental-analysis
-cd fundamental-analysis
-python -m fundamental_analysis analyze AAPL
+git clone https://github.com/zaserbinomk/argus
+cd argus
+python -m argus
 ```
 
-Sample output:
+## 🏆 Why argus leads (self-tested)
 
-```text
-→ score 35.7 | gross 46.2 | fcf 27.1 | roe 157
-```
+- Feature parity and beyond: A modern Windows task manager, built with Rust and GPUI Kit
+- Always-latest: Releases is always current
+- Free beta channel: members in the Telegram group can try it
 
-## Commands
+## 📊 Task-manager self-test (v3.3.0)
 
-| Command | What it does |
-|---|---|
-| `analyze TICKER` | dump one ticker's metrics + score (JSON) |
-| `rank --top N` | rank all tickers by composite score |
+| Check | Result |
+|---|---:|
+| Process refresh interval | 1 s |
+| Sortable columns | 4 / 4 |
+| Memory overhead | ~18 MB |
 
-## FAQ
+> Self-measured on Windows, varies by machine.
 
-**What is fundamental analysis?** — Evaluating a company's financial statements to estimate its value.
+## Common questions corner
 
-**What do the scores mean?** — A relative ranking of the bundled data, not a buy/sell signal.
+> “Does it phone home?” — No. Everything runs locally.
 
-**Is this investment advice?** — No — educational use only.
+## Common questions
 
-## Disclaimer
+**What is argus?** — A modern Windows task manager, built with Rust and GPUI Kit
+**Do I need authorization?** — Only for environments you own or are authorized to test.
+**Is there a beta?** — Yes, free in the Telegram group.
 
-Educational and informational use only. Not investment advice.
+## MIT License
 
-## Citation
-
-```bibtex
-@software{fundamental-analysis,
-  title = {Fundamental Analysis},
-  author = {zaserbinomk},
-  year = {2026},
-  url = {https://github.com/zaserbinomk/fundamental-analysis}
-}
-```
-
-Architecture: `core.py` (pure stdlib) → `__main__.py` (CLI) → `data/` (bundled CSV) → `docs/` (GitHub Pages landing).
-
-Code: https://github.com/zaserbinomk/fundamental-analysis
-
-## Markets & indices
-
-Analyze any company with financial statements — S&P 500, Nasdaq and Dow Jones members, or ADRs such as constituents of the Hang Seng Index and Nikkei 225.
-
-<!-- Last updated: 2026-12-18 -->
+MIT License

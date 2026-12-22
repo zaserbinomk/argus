@@ -1,9 +1,0 @@
-ticker,name,gross_margin_pct,operating_margin_pct,fcf_margin_pct,roe_pct,rev_growth_pct
-AAPL,Apple,46.2,29.8,27.1,157.0,6.1
-MSFT,Microsoft,69.8,44.6,35.2,33.1,15.0
-GOOGL,Alphabet,58.3,32.0,24.2,30.0,14.0
-NVDA,NVIDIA,74.0,62.4,45.6,91.0,78.0
-META,Meta Platforms,81.0,42.0,32.5,37.0,22.0
-AMZN,Amazon,47.0,10.8,15.2,24.0,12.0
-AVGO,Broadcom,63.0,45.0,38.0,64.0,44.0
-LLY,Eli Lilly,81.0,35.0,28.0,55.0,27.0

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://zaserbinomk.github.io/argus/"><img src="docs/assets/banner.svg" alt="Argus" width="100%"></a>
+  <a href="https://zaserbinomk.github.io/argus/"><img src="https://github.com/zaserbinomk/argus/raw/main/docs/assets/banner.svg" alt="Argus" width="100%"></a>
 </p>
 
 <p align="center"><a href="https://zaserbinomk.github.io/argus/"><b>🧭 Guided tutorial — Docs</b></a></p>
